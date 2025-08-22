@@ -10,6 +10,8 @@ let computerScore = 0;
 let round = 0;
 const totalRounds = 5;
 
+
+
 choices.forEach(choice => {
     choice.addEventListener('click', () => {
         if (round >= totalRounds) return;
